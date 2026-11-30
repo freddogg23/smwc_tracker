@@ -3720,7 +3720,7 @@
   {
     "Dropdown Selection": "Bunbun 3",
     "ROM Hack Title": "Bunbun 3",
-    "Created By": "sio-kedelic",
+    "Created By": "sky-kedelic",
     "Exits": 24,
     "Difficulty": "Advanced",
     "Type": "Kaizo",
@@ -3733,7 +3733,7 @@
   {
     "Dropdown Selection": "Bunbun 4",
     "ROM Hack Title": "Bunbun 4",
-    "Created By": "sio-kedelic",
+    "Created By": "sky-kedelic",
     "Exits": 27,
     "Difficulty": "Advanced",
     "Type": "Kaizo",
@@ -3746,7 +3746,7 @@
   {
     "Dropdown Selection": "Bunbun World",
     "ROM Hack Title": "Bunbun World",
-    "Created By": "sio-kedelic",
+    "Created By": "sky-kedelic",
     "Exits": 19,
     "Difficulty": "Advanced",
     "Type": "Kaizo",
@@ -3759,7 +3759,7 @@
   {
     "Dropdown Selection": "Bunbun World 2",
     "ROM Hack Title": "Bunbun World 2",
-    "Created By": "sio-kedelic",
+    "Created By": "sky-kedelic",
     "Exits": 19,
     "Difficulty": "Advanced",
     "Type": "Kaizo",
@@ -10387,6 +10387,19 @@
     "SMWCentral Rating": "4.42"
   },
   {
+    "Dropdown Selection": "Kaizo: Maximum 'Zo (PaneraBred64 Edition)",
+    "ROM Hack Title": "Kaizo: Maximum 'Zo (PaneraBred64 Edition)",
+    "Created By": "Mars",
+    "Exits": 10,
+    "Difficulty": "Master",
+    "Type": "Kaizo",
+    "Added Date": "2026-11-30",
+    "SMWC ID": "43523",
+    "SMWCentral Page URL": "https://www.smwcentral.net/?a=details&id=43523&p=section",
+    "Direct Download URL": "https://dl.smwcentral.net/43523/Kaizo%20Maximum%20%27Zo%20PaneraBred64%20Edition.zip",
+    "SMWCentral Rating": "0"
+  },
+  {
     "Dropdown Selection": "Kamek and the Shroobs",
     "ROM Hack Title": "Kamek and the Shroobs",
     "Created By": "1339",
@@ -11208,7 +11221,7 @@
   {
     "Dropdown Selection": "Legends of the Hidden Thwimple",
     "ROM Hack Title": "Legends of the Hidden Thwimple",
-    "Created By": "BeeKaay, Christina Hendricks, FerpyMcFrosting, GbreezeSunset, MiracleWater, Romhack Races, TheBourgyman, YMM, dtothefourth, margot, sio-kedelic",
+    "Created By": "BeeKaay, Christina Hendricks, FerpyMcFrosting, GbreezeSunset, MiracleWater, Romhack Races, TheBourgyman, YMM, dtothefourth, margot, sky-kedelic",
     "Exits": 7,
     "Difficulty": "Expert",
     "Type": "Kaizo",
@@ -12248,7 +12261,7 @@
   {
     "Dropdown Selection": "Mario & Friends in: Volcanic Panic",
     "ROM Hack Title": "Mario & Friends in: Volcanic Panic",
-    "Created By": "CircleFriendo, HamOfJustice, sio-kedelic",
+    "Created By": "CircleFriendo, HamOfJustice, sky-kedelic",
     "Exits": 21,
     "Difficulty": "Casual",
     "Type": "Standard",
@@ -12404,7 +12417,7 @@
   {
     "Dropdown Selection": "Mario and Friends in: The Ghost's Gallery",
     "ROM Hack Title": "Mario and Friends in: The Ghost's Gallery",
-    "Created By": "CircleFriendo, HamOfJustice, sio-kedelic",
+    "Created By": "CircleFriendo, HamOfJustice, sky-kedelic",
     "Exits": 1,
     "Difficulty": "Casual",
     "Type": "Standard",
@@ -20225,7 +20238,7 @@
     "SMWC ID": "42894",
     "SMWCentral Page URL": "https://www.smwcentral.net/?a=details&id=42894&p=section",
     "Direct Download URL": "https://dl.smwcentral.net/42894/Scrap%20Diary%20v1.0.zip",
-    "SMWCentral Rating": "4.86"
+    "SMWCentral Rating": "4.88"
   },
   {
     "Dropdown Selection": "Scyther Our Savior",
@@ -23696,7 +23709,7 @@
     "SMWC ID": "17395",
     "SMWCentral Page URL": "https://www.smwcentral.net/?a=details&id=17395&p=section",
     "Direct Download URL": "https://dl.smwcentral.net/17395/Super%20Gracie%20World%20v1.3.bps.zip",
-    "SMWCentral Rating": "4.8"
+    "SMWCentral Rating": "4.73"
   },
   {
     "Dropdown Selection": "Super Hacked World",
