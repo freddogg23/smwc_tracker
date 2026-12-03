@@ -3325,7 +3325,7 @@
     "SMWC ID": "40169",
     "SMWCentral Page URL": "https://www.smwcentral.net/?a=details&id=40169&p=section",
     "Direct Download URL": "https://dl.smwcentral.net/40169/BowsersCasino.zip",
-    "SMWCentral Rating": "5"
+    "SMWCentral Rating": "4.67"
   },
   {
     "Dropdown Selection": "Bowser's Castle",
@@ -3547,6 +3547,19 @@
     "SMWCentral Page URL": "https://www.smwcentral.net/?a=details&id=22536&p=section",
     "Direct Download URL": "https://dl.smwcentral.net/22536/BreadWorld.zip",
     "SMWCentral Rating": "4"
+  },
+  {
+    "Dropdown Selection": "Breaker Shells",
+    "ROM Hack Title": "Breaker Shells",
+    "Created By": "Breno Henrique, Daniel Pedroza, flavioinsanity",
+    "Exits": 6,
+    "Difficulty": "Expert",
+    "Type": "Kaizo",
+    "Added Date": "2026-12-02",
+    "SMWC ID": "43819",
+    "SMWCentral Page URL": "https://www.smwcentral.net/?a=details&id=43819&p=section",
+    "Direct Download URL": "https://dl.smwcentral.net/43819/BreakerShells.zip",
+    "SMWCentral Rating": "0"
   },
   {
     "Dropdown Selection": "Breakfast Kaizo 2: Elevensies",
@@ -12185,13 +12198,13 @@
     "ROM Hack Title": "Maker's Mark",
     "Created By": "bald_ridge",
     "Exits": 18,
-    "Difficulty": "Expert",
+    "Difficulty": "Master",
     "Type": "Kaizo",
-    "Added Date": "2026-11-23",
-    "SMWC ID": "43522",
-    "SMWCentral Page URL": "https://www.smwcentral.net/?a=details&id=43522&p=section",
-    "Direct Download URL": "https://dl.smwcentral.net/43522/Makers%20Mark.zip",
-    "SMWCentral Rating": "4.5"
+    "Added Date": "2026-12-03",
+    "SMWC ID": "43566",
+    "SMWCentral Page URL": "https://www.smwcentral.net/?a=details&id=43566&p=section",
+    "Direct Download URL": "https://dl.smwcentral.net/43566/Makers%20Mark%20.zip",
+    "SMWCentral Rating": "5"
   },
   {
     "Dropdown Selection": "mancorsa",
@@ -20303,7 +20316,7 @@
     "SMWC ID": "33861",
     "SMWCentral Page URL": "https://www.smwcentral.net/?a=details&id=33861&p=section",
     "Direct Download URL": "https://dl.smwcentral.net/33861/SeekTheDiscrepancy.zip",
-    "SMWCentral Rating": "4.95"
+    "SMWCentral Rating": "4.96"
   },
   {
     "Dropdown Selection": "Send Your Regrets to the Czar",
