@@ -5119,7 +5119,7 @@
     "SMWC ID": "32446",
     "SMWCentral Page URL": "https://www.smwcentral.net/?a=details&id=32446&p=section",
     "Direct Download URL": "https://dl.smwcentral.net/32446/Cruisy%20v1.1.zip",
-    "SMWCentral Rating": "4.33"
+    "SMWCentral Rating": "4.5"
   },
   {
     "Dropdown Selection": "Cube´s Kaizo World",
@@ -21452,7 +21452,7 @@
   {
     "Dropdown Selection": "SMW Returns",
     "ROM Hack Title": "SMW Returns",
-    "Created By": "KT.",
+    "Created By": "KT_smw",
     "Exits": 55,
     "Difficulty": "Intermediate",
     "Type": "Standard",
@@ -21465,7 +21465,7 @@
   {
     "Dropdown Selection": "SMW Returns 2",
     "ROM Hack Title": "SMW Returns 2",
-    "Created By": "KT.",
+    "Created By": "KT_smw",
     "Exits": 73,
     "Difficulty": "Casual",
     "Type": "Standard",
@@ -21478,7 +21478,7 @@
   {
     "Dropdown Selection": "SMW Returns EX",
     "ROM Hack Title": "SMW Returns EX",
-    "Created By": "Gaia, KT.",
+    "Created By": "Gaia, KT_smw",
     "Exits": 48,
     "Difficulty": "Casual",
     "Type": "Standard",
