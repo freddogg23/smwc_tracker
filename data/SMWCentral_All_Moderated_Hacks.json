@@ -9412,6 +9412,19 @@
     "SMWCentral Rating": "5"
   },
   {
+    "Dropdown Selection": "Inshelligence",
+    "ROM Hack Title": "Inshelligence",
+    "Created By": "Saphros",
+    "Exits": 12,
+    "Difficulty": "Expert",
+    "Type": "Kaizo",
+    "Added Date": "2026-12-12",
+    "SMWC ID": "44061",
+    "SMWCentral Page URL": "https://www.smwcentral.net/?a=details&id=44061&p=section",
+    "Direct Download URL": "https://dl.smwcentral.net/44061/Inshelligence.zip",
+    "SMWCentral Rating": "5"
+  },
+  {
     "Dropdown Selection": "INSOMNIA",
     "ROM Hack Title": "INSOMNIA",
     "Created By": "Dr.Moe",
@@ -10228,7 +10241,7 @@
     "SMWC ID": "42670",
     "SMWCentral Page URL": "https://www.smwcentral.net/?a=details&id=42670&p=section",
     "Direct Download URL": "https://dl.smwcentral.net/42670/KaizoBreezev1.1.zip",
-    "SMWCentral Rating": "4.64"
+    "SMWCentral Rating": "4.67"
   },
   {
     "Dropdown Selection": "Kaizo Consistency",
@@ -11212,10 +11225,10 @@
     "Exits": 26,
     "Difficulty": "Advanced",
     "Type": "Kaizo",
-    "Added Date": "2026-12-05",
-    "SMWC ID": "43939",
-    "SMWCentral Page URL": "https://www.smwcentral.net/?a=details&id=43939&p=section",
-    "Direct Download URL": "https://dl.smwcentral.net/43939/LEGACY.zip",
+    "Added Date": "2026-12-12",
+    "SMWC ID": "44014",
+    "SMWCentral Page URL": "https://www.smwcentral.net/?a=details&id=44014&p=section",
+    "Direct Download URL": "https://dl.smwcentral.net/44014/LEGACY_1.11.zip",
     "SMWCentral Rating": "4"
   },
   {
@@ -21252,7 +21265,7 @@
     "SMWC ID": "42687",
     "SMWCentral Page URL": "https://www.smwcentral.net/?a=details&id=42687&p=section",
     "Direct Download URL": "https://dl.smwcentral.net/42687/Smoked%20Fish%20and%20Cabbage%202%20v1.1.zip",
-    "SMWCentral Rating": "4.79"
+    "SMWCentral Rating": "4.8"
   },
   {
     "Dropdown Selection": "Smoked Fish and Cabbage 3",
