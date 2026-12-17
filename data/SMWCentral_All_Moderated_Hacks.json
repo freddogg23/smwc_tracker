@@ -975,6 +975,19 @@
     "SMWCentral Rating": "4.8"
   },
   {
+    "Dropdown Selection": "A Pretty bad idea",
+    "ROM Hack Title": "A Pretty bad idea",
+    "Created By": "Dixy",
+    "Exits": 8,
+    "Difficulty": "Master",
+    "Type": "Kaizo",
+    "Added Date": "2026-12-17",
+    "SMWC ID": "44101",
+    "SMWCentral Page URL": "https://www.smwcentral.net/?a=details&id=44101&p=section",
+    "Direct Download URL": "https://dl.smwcentral.net/44101/Pretty_bad.zip",
+    "SMWCentral Rating": "0"
+  },
+  {
     "Dropdown Selection": "a pretty view",
     "ROM Hack Title": "a pretty view",
     "Created By": "Dixy",
@@ -4742,7 +4755,7 @@
     "SMWC ID": "32999",
     "SMWCentral Page URL": "https://www.smwcentral.net/?a=details&id=32999&p=section",
     "Direct Download URL": "https://dl.smwcentral.net/32999/ColdsweatandTears.zip",
-    "SMWCentral Rating": "4.8"
+    "SMWCentral Rating": "4.81"
   },
   {
     "Dropdown Selection": "COLLAB",
@@ -35830,7 +35843,7 @@
   {
     "Dropdown Selection": "Whatever this is - Demo",
     "ROM Hack Title": "Whatever this is - Demo",
-    "Created By": "Yohipea7.62",
+    "Created By": "Yoshipea7.62",
     "Exits": 5,
     "Difficulty": "Intermediate",
     "Type": "Standard",
