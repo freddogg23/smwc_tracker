@@ -1901,13 +1901,13 @@
     "Dropdown Selection": "Anita Kaizo Land",
     "ROM Hack Title": "Anita Kaizo Land",
     "Created By": "Azula16",
-    "Exits": 7,
-    "Difficulty": "Advanced",
+    "Exits": 11,
+    "Difficulty": "Casual",
     "Type": "Kaizo",
-    "Added Date": "2021-07-29",
-    "SMWC ID": "27829",
-    "SMWCentral Page URL": "https://www.smwcentral.net/?a=details&id=27829&p=section",
-    "Direct Download URL": "https://dl.smwcentral.net/27829/Anita%20Kaizo%20Land%20V1.1.zip",
+    "Added Date": "2026-12-19",
+    "SMWC ID": "44149",
+    "SMWCentral Page URL": "https://www.smwcentral.net/?a=details&id=44149&p=section",
+    "Direct Download URL": "https://dl.smwcentral.net/44149/Anita_Bananita.zip",
     "SMWCentral Rating": "3.88"
   },
   {
@@ -2714,7 +2714,7 @@
     "SMWC ID": "40437",
     "SMWCentral Page URL": "https://www.smwcentral.net/?a=details&id=40437&p=section",
     "Direct Download URL": "https://dl.smwcentral.net/40437/BeautifulNotSoDangerous_v1.0%20.zip",
-    "SMWCentral Rating": "4.96"
+    "SMWCentral Rating": "4.93"
   },
   {
     "Dropdown Selection": "Beautiful Dangerous",
@@ -3559,7 +3559,7 @@
     "SMWC ID": "44017",
     "SMWCentral Page URL": "https://www.smwcentral.net/?a=details&id=44017&p=section",
     "Direct Download URL": "https://dl.smwcentral.net/44017/BBQ%20alpha.zip",
-    "SMWCentral Rating": "0"
+    "SMWCentral Rating": "3"
   },
   {
     "Dropdown Selection": "Bread World",
@@ -11255,7 +11255,7 @@
     "SMWC ID": "44014",
     "SMWCentral Page URL": "https://www.smwcentral.net/?a=details&id=44014&p=section",
     "Direct Download URL": "https://dl.smwcentral.net/44014/LEGACY_1.11.zip",
-    "SMWCentral Rating": "4.2"
+    "SMWCentral Rating": "4.33"
   },
   {
     "Dropdown Selection": "Legend of the Rift, Volume 1: Venus",
@@ -22371,6 +22371,19 @@
     "SMWCentral Page URL": "https://www.smwcentral.net/?a=details&id=23490&p=section",
     "Direct Download URL": "https://dl.smwcentral.net/23490/Standard%20SMW%20ROM%20Hack%20%28Fixed%20Demo%29.bps.zip",
     "SMWCentral Rating": "4.5"
+  },
+  {
+    "Dropdown Selection": "Star World <3",
+    "ROM Hack Title": "Star World <3",
+    "Created By": "Boosius",
+    "Exits": 12,
+    "Difficulty": "Advanced",
+    "Type": "Standard",
+    "Added Date": "2026-12-19",
+    "SMWC ID": "44110",
+    "SMWCentral Page URL": "https://www.smwcentral.net/?a=details&id=44110&p=section",
+    "Direct Download URL": "https://dl.smwcentral.net/44110/STARWORLD3.zip",
+    "SMWCentral Rating": "5"
   },
   {
     "Dropdown Selection": "Stardust",
