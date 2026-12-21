@@ -1,0 +1,9 @@
+﻿Operation,Dropdown Selection,ROM Hack Title,Created By,Exits,Difficulty,Type,Added Date,SMWC ID,SMWCentral Page URL,Direct Download URL,SMWCentral Rating
+UPSERT,Mount Pentimento,Mount Pentimento,GbreezeSunset,117,Advanced,Standard,2026-12-21,43178,https://www.smwcentral.net/?a=details&id=43178&p=section,https://dl.smwcentral.net/43178/Mount%20Pentimento%20%28V1.2%29.zip,5
+UPSERT,Another Mario World,Another Mario World,Stivi,54,Casual,Standard,2026-12-21,44030,https://www.smwcentral.net/?a=details&id=44030&p=section,https://dl.smwcentral.net/44030/Another%20Mario%20World%20v1.2.1.zip,3.89
+UPSERT,Zap Lena World,Zap Lena World,SKAW Adri,13,Advanced,Kaizo,2020-09-10,24421,https://www.smwcentral.net/?a=details&id=24421&p=section,https://dl.smwcentral.net/24421/Zap%20Lena%20World%20v1.2.zip,4.17
+UPSERT,Kibeth Takes a Walk,Kibeth Takes a Walk,bsolt,11,Advanced,Kaizo,2021-01-18,25929,https://www.smwcentral.net/?a=details&id=25929&p=section,https://dl.smwcentral.net/25929/KTaW.zip,4.86
+UPSERT,Tarot,Tarot,Mega,20,Master,Kaizo,2026-11-18,43463,https://www.smwcentral.net/?a=details&id=43463&p=section,https://dl.smwcentral.net/43463/Tarot.zip,4.83
+UPSERT,Legacy,Legacy,Insanit,26,Advanced,Kaizo,2026-12-12,44014,https://www.smwcentral.net/?a=details&id=44014&p=section,https://dl.smwcentral.net/44014/LEGACY_1.11.zip,4.43
+DELETE,Mount Pentimento,Mount Pentimento,GbreezeSunset,117,Advanced,Standard,2026-09-01,43071,https://www.smwcentral.net/?a=details&id=43071&p=section,https://dl.smwcentral.net/43071/Mount%20Pentimento%20%28V1.1%29.zip,5
+DELETE,Another Mario World,Another Mario World,Stivi,54,Casual,Standard,2026-12-11,43968,https://www.smwcentral.net/?a=details&id=43968&p=section,https://dl.smwcentral.net/43968/Another%20Mario%20World%201.2.zip,3.85
