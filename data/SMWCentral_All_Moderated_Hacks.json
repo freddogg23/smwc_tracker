@@ -11847,7 +11847,7 @@
     "ROM Hack Title": "Luigi's Adventure OSE",
     "Created By": "Anikiti",
     "Exits": 87,
-    "Difficulty": "Advanced",
+    "Difficulty": "Expert",
     "Type": "Standard",
     "Added Date": "2023-10-20",
     "SMWC ID": "34399",
@@ -19506,10 +19506,10 @@
     "Exits": 12,
     "Difficulty": "Expert",
     "Type": "Kaizo",
-    "Added Date": "2024-08-28",
-    "SMWC ID": "38314",
-    "SMWCentral Page URL": "https://www.smwcentral.net/?a=details&id=38314&p=section",
-    "Direct Download URL": "https://dl.smwcentral.net/38314/REMIX_FINAL1.1.zip",
+    "Added Date": "2026-12-27",
+    "SMWC ID": "44200",
+    "SMWCentral Page URL": "https://www.smwcentral.net/?a=details&id=44200&p=section",
+    "Direct Download URL": "https://dl.smwcentral.net/44200/REMIX1.2.zip",
     "SMWCentral Rating": "4.6"
   },
   {
@@ -35214,7 +35214,7 @@
     "SMWC ID": "38882",
     "SMWCentral Page URL": "https://www.smwcentral.net/?a=details&id=38882&p=section",
     "Direct Download URL": "https://dl.smwcentral.net/38882/reasonably%20long%20kaizo%20game%20but%20it%27s%20version%201.1.1%20now.zip",
-    "SMWCentral Rating": "4.33"
+    "SMWCentral Rating": "4.67"
   },
   {
     "Dropdown Selection": "Venture",
