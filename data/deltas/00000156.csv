@@ -1,0 +1,6 @@
+﻿Operation,Dropdown Selection,ROM Hack Title,Created By,Exits,Difficulty,Type,Added Date,SMWC ID,SMWCentral Page URL,Direct Download URL,SMWCentral Rating
+UPSERT,Midsummer,Midsummer,pnaha,19,Expert,Kaizo,2027-01-01,44106,https://www.smwcentral.net/?a=details&id=44106&p=section,https://dl.smwcentral.net/44106/Midsummer%201.1.zip,5
+UPSERT,Voyager,Voyager,Parahax,24,Expert,Kaizo,2021-11-05,28513,https://www.smwcentral.net/?a=details&id=28513&p=section,https://dl.smwcentral.net/28513/Voyager%20v1.27.zip,4.2
+UPSERT,Super Mario World-2,Super Mario World-2,Easy Difficulty,90,Expert,Standard,2024-07-19,37830,https://www.smwcentral.net/?a=details&id=37830&p=section,https://dl.smwcentral.net/37830/SMW-2.zip,3.55
+UPSERT,"Luigi's Mystic Saga 2 - New Year, New Adventure!","Luigi's Mystic Saga 2 - New Year, New Adventure!",Tiozinho,21,Advanced,Standard,2026-12-14,44050,https://www.smwcentral.net/?a=details&id=44050&p=section,https://dl.smwcentral.net/44050/Luigi%27s%20Mystic%20Saga%202%20-%20New%20Year%2C%20New%20Adventure.zip,4
+DELETE,Midsummer,Midsummer,pnaha,19,Expert,Kaizo,2026-11-20,43537,https://www.smwcentral.net/?a=details&id=43537&p=section,https://dl.smwcentral.net/43537/Midsummer%201.0.zip,5
